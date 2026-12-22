@@ -129,6 +129,6 @@ VoirTournoi affiche la liste des matchs d’un tournoi, avec ces joueurs et le g
 
 ### 5e fichier : Tests
 
-Un jeu de tests réalisé pour vérifier la consistance de la base de données dans différentes situations.
+Un jeu de tests réalisé pour vérifier la fiabilité de la base de données dans différentes situations.
 
 
